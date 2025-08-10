@@ -1,0 +1,29 @@
+[
+  {
+    "id": "evt-001",
+    "date": "2025-08-08",
+    "country": "United Kingdom",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "summary": "Vandalism at synagogue — graffiti on building exterior (reported).",
+    "source": "https://www.cst.org.uk"
+  },
+  {
+    "id": "evt-002",
+    "date": "2025-08-07",
+    "country": "United States",
+    "lat": 40.7128,
+    "lon": -74.0060,
+    "summary": "Assault reported outside community center (police report).",
+    "source": "https://www.adl.org"
+  },
+  {
+    "id": "evt-003",
+    "date": "2025-07-30",
+    "country": "France",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "summary": "Online-targeted harassment campaign reported by local Jewish org.",
+    "source": "https://example.org/report"
+  }
+]

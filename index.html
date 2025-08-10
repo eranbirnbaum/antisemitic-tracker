@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Antisemitic Incidents Tracker — Prototype</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-sA+e2r0G8f4p1b0gk0gq5Y8FJdV0sA0kQk5Q2Q2XW2w="
+    crossorigin=""/>
+
+  <!-- markercluster CSS (optional but useful) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Antisemitic Incidents Tracker — Prototype</h1>
+      <p class="tagline">A simple, local demo showing recent reported incidents. Not live. Edit <code>events.json</code> to add data.</p>
+    </div>
+  </header>
+
+  <main class="container grid">
+    <section id="map-section">
+      <div id="map"></div>
+    </section>
+
+    <aside id="list-section">
+      <h2>Recent events</h2>
+      <div id="events-list">Loading…</div>
+
+      <h3>How to add an event (quick)</h3>
+      <ol>
+        <li>Open <code>events.json</code></li>
+        <li>Add a new object with <code>id,date,country,lat,lon,summary,source</code></li>
+        <li>Save & reload this page</li>
+      </ol>
+
+      <p class="small note"><strong>Privacy:</strong> Do NOT publish personally identifying info (names, exact addresses). Use neighbourhood-level locations or omit PII.</p>
+    </aside>
+  </main>
+
+  <footer class="container">
+    <small>Prototype — data is sample only. For a production system we’ll add automated ingestion, verification, moderation, and hosting guidance.</small>
+  </footer>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-o9N1j7m3yQfXcqE8s7tCq7QZ0+dQ3p2r1h1sW3v0hKk="
+    crossorigin=""></script>
+
+  <!-- markercluster JS -->
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
